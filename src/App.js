@@ -6,6 +6,7 @@ import Addproduct from './components/Addproduct';
 import Getproduct from './components/Getproduct';
 import Makepayment from './components/Makepayment';
 import { BrowserRouter, Link, Route, Routes } from 'react-router-dom';
+import Footer from './components/Footer';
 
 function App() {
   return (
@@ -35,6 +36,7 @@ function App() {
         <Route path='/' element={ <Getproduct/>}/>
         <Route path='makepayment' element={<Makepayment/>}/>
       </Routes>
+      <Footer/>
       
      </div>
     </BrowserRouter>
